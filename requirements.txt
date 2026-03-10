@@ -1,0 +1,11 @@
+pandas
+geopandas
+folium
+requests
+shapely
+branca
+pyproj
+rtree
+fiona
+
+tqdm
